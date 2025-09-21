@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <a href="#home">Home</a>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle">☰</div>
+    </nav>
+  </header>
+<!-- Hero -->
+<section id="home" class="section hero">
+  <div class="hero-text">
+    <h1>Hello, I'm <span>Saimonie Raneses</span></h1>
+    <h3>| Designer | Student</h3>
+    <a href="#about" class="btn">Get to Know Me</a>
+    <a href="https://www.canva.com/design/DAGzlAPYoAs/sUDwObdhKc1BQ9-PX-fZXA/view?utm_content=DAGzlAPYoAs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h46dac5913d" 
+       target="_blank" 
+       class="btn" 
+       style="margin-left: 10px;">
+       View my CV
+    </a>
+  </div>
+</section>
+
+  <!-- About -->
+  <section id="about" class="section about">
+    <h2>About Me</h2>
+    <div class="about-container">
+      <img src="images/profile.jpg" alt="Profile Picture">
+      <p>
+        I’m flexible and willing to learn, adapt, and improve my skills through different challenges.
+      </p>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>XAMPP</h3>
+        <p>Used as a local development environment for school projects.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>HTML</h3>
+        <p>Created responsive websites and layouts for school activities.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>GitHub & Git Bash</h3>
+        <p>Practiced version control and collaboration for coding projects.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>JavaScript</h3>
+        <p>Implemented interactive features for websites during activities.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>MySQL</h3>
+        <p>Worked with databases for school projects requiring data storage.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill">
+        <h3>XAMPP</h3>
+        <div class="circle" data-percent="70"></div>
+      </div>
+      <div class="skill">
+        <h3>HTML</h3>
+        <div class="circle" data-percent="90"></div>
+      </div>
+      <div class="skill">
+        <h3>GitHub & Git Bash</h3>
+        <div class="circle" data-percent="75"></div>
+      </div>
+      <div class="skill">
+        <h3>JavaScript</h3>
+        <div class="circle" data-percent="80"></div>
+      </div>
+      <div class="skill">
+        <h3>MySQL</h3>
+        <div class="circle" data-percent="65"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <p>
+      📧 Email me at:
+      <a href="mailto:Raneses.saimonie1@gmail.com" class="btn">Raneses.saimonie1@gmail.com</a>
+    </p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
